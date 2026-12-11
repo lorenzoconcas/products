@@ -1,12 +1,13 @@
 {
-  "versionCode": 21,
-  "versionName": "3.2",
+  "versionCode": 22,
+  "versionName": "3.2.1",
   "apkUrl": "https://lorenzoconcas.it/minitv/MiniTV.apk",
   "notes": [
     "Allineata a MiniTV 3.2 per iPhone: una sola scheda Canali con TV e radio.",
     "Guida TV: programmi in onda, trame e timeline per le playlist che la prevedono.",
     "Nuova scheda Impostazioni: animazione e suono di avvio, formato video predefinito.",
     "Le playlist si aggiornano da sole e le sorgenti si possono disattivare senza eliminarle.",
-    "Canale singolo rinnovato, con anteprima, colori e opzioni avanzate."
+    "Canale singolo rinnovato, con anteprima, colori e opzioni avanzate.",
+    "Gli aggiornamenti ora arrivano dal nuovo indirizzo del sito."
   ]
 }
