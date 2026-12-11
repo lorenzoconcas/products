@@ -1,12 +1,12 @@
 {
-  "versionCode": 3,
-  "versionName": "2.0.1",
-  "apkUrl": "https://lorenzoconcas.github.io/minitv/MiniTV.apk",
+  "versionCode": 21,
+  "versionName": "3.2",
+  "apkUrl": "https://lorenzoconcas.it/minitv/MiniTV.apk",
   "notes": [
-    "App in italiano, inglese, francese, spagnolo e portoghese.",
-    "Sorgenti: tre riquadri colorati con il totale dei canali, quelli TV e quelli radio.",
-    "Nuova finestra per scegliere l'ordine dei gruppi.",
-    "Le playlist JSON con un titolo lo usano come nome della sorgente.",
-    "Correzioni e miglioramenti di stabilità."
+    "Allineata a MiniTV 3.2 per iPhone: una sola scheda Canali con TV e radio.",
+    "Guida TV: programmi in onda, trame e timeline per le playlist che la prevedono.",
+    "Nuova scheda Impostazioni: animazione e suono di avvio, formato video predefinito.",
+    "Le playlist si aggiornano da sole e le sorgenti si possono disattivare senza eliminarle.",
+    "Canale singolo rinnovato, con anteprima, colori e opzioni avanzate."
   ]
 }
